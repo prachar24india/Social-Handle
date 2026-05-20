@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Social Handle",
+  "description": "An all-in-one multi-client social media workspace to compose, optimize with Gemini AI, preview, and cross-publish images, reels, and news to multiple channels simultaneously.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
